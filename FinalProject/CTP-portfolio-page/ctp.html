@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Check The Price (CTP) | Tian Cowan-Ruth</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* ---------- CTP case study page styles ---------- */
+        .case-study { text-align: left; }
+        .case-study h1 { text-align: center; color: #F0939B; margin-bottom: 5px; }
+        .case-study .tagline { text-align: center; font-style: italic; margin-top: 0; }
+
+        .hero-img {
+            width: 100%;
+            border-radius: 10px;
+            border: 3px solid #F0939B;
+            margin: 20px 0 30px;
+            display: block;
+        }
+
+        /* quick facts row: team / role / timeline */
+        .facts {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+            margin-bottom: 40px;
+        }
+        .facts .card { text-align: left; }
+        .facts ul { padding-left: 20px; margin: 0; }
+
+        .case-study section { margin-bottom: 40px; }
+        .case-study h2 {
+            color: #F0939B;
+            border-bottom: 2px solid #F0939B;
+            padding-bottom: 6px;
+        }
+
+        .hmw {
+            font-size: 22px;
+            font-style: italic;
+            text-align: center;
+            padding: 20px;
+            border-left: 4px solid #F0939B;
+            border-right: 4px solid #F0939B;
+        }
+
+        .full-img {
+            width: 100%;
+            border-radius: 10px;
+            border: 2px solid #F0939B;
+            margin: 10px 0;
+            background: #ffffff;
+        }
+
+        .subflows {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 20px;
+        }
+        .subflows figure, .wire-row figure { margin: 0; text-align: center; }
+        .subflows img { width: 100%; border-radius: 8px; border: 2px solid #F0939B; background: #fff; }
+        figcaption { font-size: 14px; margin-top: 6px; }
+
+        .wire-group { margin-bottom: 30px; }
+        .wire-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            justify-content: center;
+        }
+        .wire-row img { width: 150px; border-radius: 12px; }
+
+        .pain-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 20px;
+        }
+        .pain-grid .card { text-align: left; }
+        .pain-grid ul { padding-left: 20px; }
+
+        .back-link { text-align: center; margin-top: 30px; }
+
+        @media (max-width: 768px) {
+            .wire-row img { width: 42%; }
+            .hmw { font-size: 18px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <nav aria-label="Main navigation">
+            <button class="hamburger" onclick="toggleMenu()" aria-label="Toggle navigation">
+                ☰
+            </button>
+
+            <button id="themeToggle" onclick="toggleTheme()"></button>
+
+            <div class="nav-links" id="navLinks">
+                <a href="./home.html">Home</a>
+                <a href="./about.html">About</a>
+                <a href="./projects.html">Projects</a>
+                <a href="./contact.html">Contact</a>
+            </div>
+        </nav>
+
+        <div class="about-section case-study">
+
+            <h1>Check The Price (CTP)</h1>
+            <p class="tagline">A price-comparison app that finds the cheapest version of anything you want, across every store you shop at.</p>
+
+            <!-- HERO IMAGE -->
+            <img class="hero-img" src="./pics/ctp/hero.jpg" alt="Four CTP app wireframes: welcome screen, preference picker, home feed, and filtered category results">
+
+            <!-- QUICK FACTS -->
+            <div class="facts">
+                <div class="card">
+                    <h3>Project Team</h3>
+                    <ul>
+                        <li>Tian Cowan-Ruth</li>
+                        <li>Zoe</li>
+                        <li>Jake</li>
+                        <li>Levi</li>
+                        <li>Tyler</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3>Timeline</h3>
+                    <p>August - December 2026</p>
+                    <h3>Tools</h3>
+                    <p>Figma, paper sketching, Google Slides</p>
+                </div>
+                <div class="card">
+                    <h3>What I Did</h3>
+                    <ul>
+                        <li>Ran our contextual inquiry: watched two participants shop online (a screen protector on Amazon, and a water bottle across Amazon, Owala and Dick's Sporting Goods)</li>
+                        <li>Wrote one of our team's personas from that research</li>
+                        <li>Made a research infographic from my inquiry data</li>
+                        <!-- TODO Tian: add what you did in P4/P5 here (or delete this comment) -->
+                    </ul>
+                </div>
+            </div>
+
+            <!-- MOTIVATION -->
+            <section>
+                <h2>Motivation</h2>
+                <p>As a college student, I'm always trying to stretch my money, and I've lost count of how many tabs I've had open comparing the same item on different sites. I was interested in this topic because finding the best price shouldn't take that much time or stress. I wanted to design something that does the comparing for you, so you can trust you got the best deal.</p>
+            </section>
+
+            <!-- HOW MIGHT WE -->
+            <section>
+                <h2>How Might We</h2>
+                <p class="hmw">How might we help users quickly identify the cheapest version of a product across all retail platforms?</p>
+                <p>Check The Price (CTP) removes the stress of jumping between tabs to find the lowest price. Search for something like "shoes," and CTP uses your preferences to show deals from the stores you shop at, highlighting the cheapest and most discounted options. It's not a remake of Amazon. It's more like a personalized online magazine of everything you've ever wanted. When you check out, CTP sends you to the retailer's site with any discount already applied.</p>
+            </section>
+
+            <!-- USER RESEARCH SUMMARY -->
+            <section>
+                <h2>User Research Summary</h2>
+                <!-- TODO Tian: paste/update your team's "Research Findings" from P2 here -->
+                <p>[Paste your updated P2 research findings here: methods (interviews, surveys, contextual inquiry), who you talked to, and what you found.]</p>
+            </section>
+
+            <!-- KEY TAKEAWAYS -->
+            <section>
+                <h2>Key Takeaways</h2>
+                <!-- TODO Tian: paste/update your team's 3 key takeaways from P2 -->
+                <ol>
+                    <li>[Takeaway 1]</li>
+                    <li>[Takeaway 2]</li>
+                    <li>[Takeaway 3]</li>
+                </ol>
+            </section>
+
+            <!-- PERSONAS / INFOGRAPHICS -->
+            <section>
+                <h2>Personas &amp; Infographics</h2>
+                <!-- TODO Tian: add your P2 persona(s)/infographic images, e.g.
+                     <img class="full-img" src="./pics/ctp/persona.jpg" alt="..."> -->
+                <p>For our journey map we combined the needs of our P2 personas into one new persona, <strong>Cheapskate Adam</strong>. Adam wants to actually save money without browsing a dozen sites, but he has been scammed before, so he also needs to trust the app. That let us design around sales, security and customer service at once.</p>
+            </section>
+
+            <!-- JOURNEY MAP -->
+            <section>
+                <h2>Journey Map</h2>
+                <p><strong>Scenario:</strong> Adam is looking for a shopping platform where he can actually save money without browsing multiple sites to find the cheapest item.</p>
+                <a href="./pics/ctp/journey-map.jpg" target="_blank">
+                    <img class="full-img" src="./pics/ctp/journey-map.jpg" alt="Journey map for Cheapskate Adam: opening the app, searching for an item, and filtering results, with his emotions and opportunities at each phase">
+                </a>
+            </section>
+
+            <!-- USER FLOW -->
+            <section>
+                <h2>User Flow Diagram</h2>
+                <p>Our full user flow, from downloading CTP to buying an item and recommending it to a friend.</p>
+                <a href="./pics/ctp/user-flow.jpg" target="_blank">
+                    <img class="full-img" src="./pics/ctp/user-flow.jpg" alt="Hand-drawn user flow diagram of the CTP app">
+                </a>
+
+                <p>We split the start of the flow into three sub-flows, one for each way a user can enter the app:</p>
+                <div class="subflows">
+                    <figure>
+                        <a href="./pics/ctp/subflow-zoe.jpg" target="_blank"><img src="./pics/ctp/subflow-zoe.jpg" alt="Sub-flow: making an account and choosing preferences"></a>
+                        <figcaption>Making an account + choosing preferences (Zoe)</figcaption>
+                    </figure>
+                    <figure>
+                        <a href="./pics/ctp/subflow-jake.jpg" target="_blank"><img src="./pics/ctp/subflow-jake.jpg" alt="Sub-flow: skipping preferences and browsing as a guest"></a>
+                        <figcaption>Skipping preferences, browsing as a guest (Jake)</figcaption>
+                    </figure>
+                    <figure>
+                        <a href="./pics/ctp/subflow-tyler.jpg" target="_blank"><img src="./pics/ctp/subflow-tyler.jpg" alt="Sub-flow: opening the app when already logged in"></a>
+                        <figcaption>Opening the app already logged in (Tyler)</figcaption>
+                    </figure>
+                </div>
+            </section>
+
+            <!-- WIREFRAMES -->
+            <section>
+                <h2>Wireframes</h2>
+                <p>Each sub-flow was turned into a set of testable wireframes in Figma.</p>
+
+                <div class="wire-group">
+                    <h3>Creating an account</h3>
+                    <div class="wire-row">
+                        <img src="./pics/ctp/zoe-welcome.jpg" alt="Welcome to CTP screen">
+                        <img src="./pics/ctp/zoe-create-account.jpg" alt="Create account screen">
+                        <img src="./pics/ctp/zoe-login.jpg" alt="Login screen">
+                        <img src="./pics/ctp/zoe-preferences.jpg" alt="Choose your preferences screen">
+                        <img src="./pics/ctp/zoe-preferences-done.jpg" alt="More preference options with done button">
+                        <img src="./pics/ctp/zoe-mailing.jpg" alt="Set up mailing information screen">
+                        <img src="./pics/ctp/zoe-dream-homepage.jpg" alt="Create your dream homepage screen">
+                    </div>
+                </div>
+
+                <div class="wire-group">
+                    <h3>Guest log-in</h3>
+                    <div class="wire-row">
+                        <img src="./pics/ctp/jake-create-account.jpg" alt="Create account screen with skip option">
+                        <img src="./pics/ctp/jake-guest-login.jpg" alt="Guest log-in screen">
+                    </div>
+                </div>
+
+                <div class="wire-group">
+                    <h3>Already logged in</h3>
+                    <div class="wire-row">
+                        <img src="./pics/ctp/tyler-home.jpg" alt="Home page with search bar, category tabs and item grid">
+                        <img src="./pics/ctp/tyler-filtered.jpg" alt="Home page filtered to one category">
+                    </div>
+                </div>
+            </section>
+
+            <!-- PAIN POINTS -->
+            <section>
+                <h2>Pain Points</h2>
+                <p>We each tested our wireframes with someone outside the team. Here's where testers got stuck:</p>
+                <div class="pain-grid">
+                    <div class="card">
+                        <h3>Creating an account</h3>
+                        <ul>
+                            <li>The preferences were too scattered, and the number of options was overwhelming.</li>
+                            <li>Some buttons didn't work or didn't make sense.</li>
+                            <li>Some screens had awkward empty space.</li>
+                        </ul>
+                    </div>
+                    <div class="card">
+                        <h3>Guest log-in</h3>
+                        <ul>
+                            <li>The "Skip" button wasn't intuitive; the tester expected it to make them log in as a guest.</li>
+                            <li>Some buttons didn't do anything.</li>
+                        </ul>
+                    </div>
+                    <div class="card">
+                        <h3>Already logged in</h3>
+                        <ul>
+                            <li>The home page could use a better color.</li>
+                            <li>There was no way to get to your account or see what's in your cart.</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- REFINED PROTOTYPE (optional) -->
+            <!-- TODO Tian: if you have P5 refined prototype images, add a section here like:
+            <section>
+                <h2>Refined Prototype</h2>
+                <img class="full-img" src="./pics/ctp/refined-1.jpg" alt="...">
+            </section>
+            -->
+
+            <p class="back-link"><a class="card-button" href="./projects.html">← Back to Projects</a></p>
+        </div>
+    </div>
+
+</body>
+<script src="portfolio.js"></script>
+</html>
